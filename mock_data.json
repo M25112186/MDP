@@ -1,0 +1,42 @@
+{
+  "-OExample001": {
+    "device_id": "ESP32_WATER_TESTER", "fw": "2.0",
+    "temperature_c": 27.5, "temp_compensated": true,
+    "ec_us_cm": 600, "tds_ppm": 300, "tds_raw": 1200, "tds_status": "ok", "tds_k_factor": 1.0,
+    "ph_voltage_mv": 1850, "ph_value": 7.2, "ph_calibrated": true, "ph_raw": 2200, "ph_status": "ok",
+    "turbidity_mv": 4100, "turbidity_ntu": 1, "turbidity_calibrated": true, "turbidity_raw": 3000, "turbidity_status": "ok",
+    "uptime_ms": 120000, "time_synced": true, "timestamp": "2026-12-04T10:00:00+05:30"
+  },
+  "-OExample002": {
+    "device_id": "ESP32_WATER_TESTER", "fw": "2.0",
+    "temperature_c": 28.0, "temp_compensated": true,
+    "ec_us_cm": 900, "tds_ppm": 450, "tds_raw": 1500, "tds_status": "ok", "tds_k_factor": 1.0,
+    "ph_voltage_mv": 2100, "ph_value": 5.2, "ph_calibrated": true, "ph_raw": 2400, "ph_status": "ok",
+    "turbidity_mv": 3500, "turbidity_ntu": 8, "turbidity_calibrated": true, "turbidity_raw": 2600, "turbidity_status": "ok",
+    "uptime_ms": 180000, "time_synced": true, "timestamp": "2026-12-04T10:05:00+05:30"
+  },
+  "-OExample003": {
+    "device_id": "ESP32_WATER_TESTER", "fw": "2.0",
+    "temperature_c": 29.0, "temp_compensated": true,
+    "ec_us_cm": 1500, "tds_ppm": 750, "tds_raw": 1900, "tds_status": "ok", "tds_k_factor": 1.0,
+    "ph_voltage_mv": 1800, "ph_value": 7.0, "ph_calibrated": true, "ph_raw": 2100, "ph_status": "ok",
+    "turbidity_mv": 2800, "turbidity_ntu": 25, "turbidity_calibrated": false, "turbidity_raw": 2000, "turbidity_status": "ok",
+    "uptime_ms": 240000, "time_synced": true, "timestamp": "2026-12-04T10:10:00+05:30"
+  },
+  "-OExample004": {
+    "device_id": "ESP32_WATER_TESTER", "fw": "2.0",
+    "temperature_c": null, "temp_compensated": false,
+    "ec_us_cm": 0, "tds_ppm": 0, "tds_raw": 0, "tds_status": "too_low", "tds_k_factor": 1.0,
+    "ph_voltage_mv": 1800, "ph_value": null, "ph_calibrated": false, "ph_raw": 2000, "ph_status": "ok",
+    "turbidity_mv": 50, "turbidity_ntu": 0, "turbidity_calibrated": false, "turbidity_raw": 20, "turbidity_status": "too_low",
+    "uptime_ms": 300000, "time_synced": false, "timestamp": null
+  },
+  "-OExample005": {
+    "device_id": "ESP32_WATER_TESTER", "fw": "2.0",
+    "temperature_c": 30.0, "temp_compensated": true,
+    "ec_us_cm": 2200, "tds_ppm": 1100, "tds_raw": 3000, "tds_status": "ok", "tds_k_factor": 1.0,
+    "ph_voltage_mv": 3100, "ph_value": 9.5, "ph_calibrated": true, "ph_raw": 4095, "ph_status": "saturated",
+    "turbidity_mv": 3200, "turbidity_ntu": 15, "turbidity_calibrated": false, "turbidity_raw": 2300, "turbidity_status": "ok",
+    "uptime_ms": 360000, "time_synced": true, "timestamp": "2026-12-04T10:20:00+05:30"
+  }
+}
